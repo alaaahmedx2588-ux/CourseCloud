@@ -6,7 +6,7 @@
 | Name | GitHub Username | Contribution |
 |---|---|---|
 | Alaa Ahmed Mahmoud | alaaahmedx2588-ux | Project idea, problem statement, and README documentation. |
-| Julia Malak | julia-mis-bi | Proposed solution, target users, and project documentation. |
+| Julia Malaka Mikhail | julia-mis-bi | Proposed solution, target users, and project documentation. |
 
 ## Team Collaboration
 
